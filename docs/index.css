@@ -1,0 +1,13 @@
+/* A map fills what it is given, so it has to be given something. Without a
+   height on the chain down to #root, the map is laid out at zero pixels and the
+   page looks empty. */
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  font: 14px/1.6 system-ui, -apple-system, 'Hiragino Sans', 'Noto Sans JP', sans-serif;
+}
